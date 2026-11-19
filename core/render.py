@@ -2,8 +2,11 @@ from copy import deepcopy
 
 from rewardgym import check_random_state
 from rewardgym.render import ImageDefinition
-from rewardgym.render.routines import FeedBackRoutine, PresentationRoutine
-from rewardgym.render.routines import ActionRoutine
+from rewardgym.render.routines import (
+    ActionRoutine,
+    FeedBackRoutine,
+    PresentationRoutine,
+)
 from rewardgym.render.stimuli import (
     STIMULUS_DEFAULTS,
     draw_robot,

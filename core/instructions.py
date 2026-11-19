@@ -1,9 +1,7 @@
-from rewardgym.render.routines.passive_routines import InstructionRoutine
-from rewardgym.render.stimulus_definitions import TextDefinition, ImageDefinition
-from rewardgym.utils import NameCounter
 import json
 import pathlib
 
+from rewardgym.render.routines.passive_routines import InstructionRoutine
 from rewardgym.render.stimuli import (
     draw_robot,
     fixation_cross,
@@ -12,6 +10,8 @@ from rewardgym.render.stimuli import (
     win_cross,
     zero_cross,
 )
+from rewardgym.render.stimulus_definitions import ImageDefinition, TextDefinition
+from rewardgym.utils import NameCounter
 
 instructions_path = (
     pathlib.Path(__file__).parent.resolve() / "assets" / "instructions_en.json"
@@ -77,7 +77,7 @@ def get_instructions():
     )
 
     part_01 = InstructionRoutine(
-        stimulus_definitions=[part_0_0],
+        stimulus_definitions=[part_0_1],
         name="part_01"
     )
 
