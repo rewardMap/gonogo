@@ -6,25 +6,15 @@ except ImportError:
     get_configs = None
 
 # try:
-from .backend_psychopy import get_psychopy_info
 # except (ImportError, NameError):
-# get_psychopy_info = None
-
+# get_render_info = None
 # try:
-from .instructions_psychopy import instructions_psychopy
-# except (ImportError, NameError):
-# instructions_psychopy = None
-
-try:
-    from .backend_pygame import get_pygame_info
-except (ImportError, NameError):
-    get_pygame_info = None
-
+from .instructions import get_instructions
+from .render import get_render_info
 
 __all__ = [
     "get_configs",
-    "get_pygame_info",
-    "get_psychopy_info",
+    "get_instructions",
+    "get_render_info",
     "get_task",
-    "instructions_psychopy",
 ]
